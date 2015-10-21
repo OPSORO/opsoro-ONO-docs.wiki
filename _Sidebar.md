@@ -1,0 +1,22 @@
+# Hardware
+* General tips  
+  
+## Modules
+* Right eyebrow  
+* Left eyebrow  
+* Mouth  
+* Right eye  
+* Left eye  
+
+## Assembling an Ono
+* Assembling the frame  
+* Wiring  
+* Skinning  
+
+# Electronics
+* [OnoHAT readme](https://github.com/cesarvandevelde/OnoHAT/blob/master/readme.md)  
+
+# Software
+* [OnoSW readme](https://github.com/cesarvandevelde/OnoSW/blob/master/readme.md)  
+* Lua Scripting API  
+* Visual Programming blocks  
