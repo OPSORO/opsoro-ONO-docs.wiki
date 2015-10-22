@@ -1,6 +1,6 @@
 | Tools          | Components                       |
 |----------------|----------------------------------|
-| Hex key 2.5 mm | 1x Right eyebrow laser-cut parts |
+| Hex key 2.5 mm | 1x Left eyebrow laser-cut parts  |
 | Cordless drill | 3x Zip-tie                       |
 | 3 mm drill bit | 2x Servo TowerPro MG996R         |
 | Flush cutters  | 12x M3x6 cap screw               |
