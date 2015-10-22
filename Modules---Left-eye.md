@@ -145,8 +145,8 @@ Attach the servo cables together using 2 zip-ties.
 |         | 2x M3x30 cap screw               |
 |         | 2x F623ZZ bearing                |
 |         | 2x eyelid-spacer                 |
-|         | 1x eyelid-gear (R)               |
-|         | 1x eyelid-idler (R)              |
+|         | 1x eyelid-gear (L)               |
+|         | 1x eyelid-idler (L)              |
 
 ## Step 4.1
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-left-eye/4.1.jpg)  
