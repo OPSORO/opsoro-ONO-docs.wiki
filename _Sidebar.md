@@ -6,7 +6,7 @@
 * [[Left eyebrow|Modules---Left-eyebrow]]  
 * [[Mouth|Modules---Mouth]]  
 * Right eye  
-* Left eye  
+* [[Left eye|Modules---Left-eye]]  
 
 ## Assembling an Ono
 * Assembling the frame  
