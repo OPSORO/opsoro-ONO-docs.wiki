@@ -2,7 +2,7 @@
 * [[General tips|Hardware---General-tips]]  
   
 ## Modules
-* Right eyebrow  
+* [[Right eyebrow|Modules---Right-eyebrow]]  
 * Left eyebrow  
 * Mouth  
 * Right eye  
