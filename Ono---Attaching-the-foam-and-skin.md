@@ -6,55 +6,55 @@
 |                  | Thread                                                                         |
 
 ## Step 1
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/1.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/1.jpg)  
 All foam parts have letters engraved in them. Start with “A”, this is the bottom part of the robot. All foam parts are sewn together using thick thread and a blunt laser-cut needle. The foam parts have holes lasered at regular intervals to make sewing easier.
 
 ## Step 2
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/2.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/2.jpg)  
 Start by attaching the tops of the legs (B and C) to A. Tie a piece of thread to the starting hole, thread the needle, and sew the parts together.
 
 ## Step 3
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/3.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/3.jpg)  
 Bend B over the skeleton, and attach it to the other side of A.
 
 ## Step 4
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/4.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/4.jpg)  
 Attach C to A.
 
 ## Step 5
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/5.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/5.jpg)  
 Bend C over the frame and attach it to A
 
 ## Step 6
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/6.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/6.jpg)  
 Sew the feet (D and E) to A, so that they encapsulate the feet of the frame.
 
 ## Step 7
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/7.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/7.jpg)  
 Do the same for the other foot.
 
 ## Step 8
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/8.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/8.jpg)  
 Attach F to the bottom and the legs. The hole in the middle is for the speaker. Start at the center and work your way to the back.
 
 ## Step 9
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/9.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/9.jpg)  
 Sew part F to itself as shown in the picture. Make sure the connector and switch are still accessible.
 
 ## Step 10
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/10.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/10.jpg)  
 Attach part G around the neck of the robot.
 
 ## Step 11
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/11.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/11.jpg)  
 Sew G to itself, closing the shape.
 
 ## Step 12
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/12.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/12.jpg)  
 Attach the front of the face (H) to the neck.
 
 ## Step 13
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skinning/13.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-skin/13.jpg)  
 At this point, you can connect the sides of the head (I and J) to the face (H)
 
 ## Step 14
