@@ -12,7 +12,7 @@
 * [[Assembling the frame|Ono---Assembling-the-frame]]  
 * [[Wiring|Ono---Wiring-the-frame]]  
 * [[Electronics|Ono---Connecting-the-electronics]]  
-* Skinning  
+* [[Skinning|Ono---Attaching-the-foam-and-skin]]  
 
 # Electronics
 * [OnoHAT readme](https://github.com/cesarvandevelde/OnoHAT/blob/master/readme.md)  
