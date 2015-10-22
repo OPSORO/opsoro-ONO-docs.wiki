@@ -8,9 +8,9 @@
 * [[Right eye|Modules---Right-eye]]  
 * [[Left eye|Modules---Left-eye]]  
 
-## Assembling an Ono
+## Assembling Ono
 * [[Assembling the frame|Ono---Assembling-the-frame]]  
-* Wiring  
+* [[Wiring|Ono---Wiring-the-frame]]  
 * Skinning  
 
 # Electronics
