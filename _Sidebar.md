@@ -3,7 +3,7 @@
   
 ## Modules
 * [[Right eyebrow|Modules---Right-eyebrow]]  
-* Left eyebrow  
+* [[Left eyebrow|Modules---Left-eyebrow]]  
 * Mouth  
 * Right eye  
 * Left eye  
