@@ -9,7 +9,7 @@
 * [[Left eye|Modules---Left-eye]]  
 
 ## Assembling an Ono
-* Assembling the frame  
+* [[Assembling the frame|Ono---Assembling-the-frame]]  
 * Wiring  
 * Skinning  
 
