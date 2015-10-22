@@ -1,5 +1,5 @@
 # Hardware
-* General tips  
+* [[General tips|Hardware---General-tips]]  
   
 ## Modules
 * Right eyebrow  
