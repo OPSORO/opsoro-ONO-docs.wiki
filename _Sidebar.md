@@ -16,7 +16,7 @@
 
 # Electronics
 * [OnoHAT readme](https://github.com/cesarvandevelde/OnoHAT/blob/master/readme.md)  
-* [[Overview of connectors||Electronics---Overview-of-connectors]]  
+* [[Overview of connectors|Electronics---Overview-of-connectors]]  
 
 # Software
 * [OnoSW readme](https://github.com/cesarvandevelde/OnoSW/blob/master/readme.md)  
