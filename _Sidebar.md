@@ -17,6 +17,7 @@
 # Electronics
 * [OnoHAT readme](https://github.com/cesarvandevelde/OnoHAT/blob/master/readme.md)  
 * [[Overview of connectors|Electronics---Overview-of-connectors]]  
+* [[Fixing Rev3 audio|Electronics---Fixing-Rev3-audio]]
 
 # Software
 * [OnoSW readme](https://github.com/cesarvandevelde/OnoSW/blob/master/readme.md)  
