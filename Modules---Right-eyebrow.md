@@ -34,4 +34,4 @@ Attach the horns to the servos. EB5 should be attached to the servo on the foreg
 
 ## Step 7
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eyebrow/7.jpg)  
-Using a bit of masking tape, label the cables. The cable of the servo in the foreground (short part) should be labeled “R_EB_OUTER”, the one in the background (longest part) “R_EB_INNER”. Zip-tie the two cables together using 3 zip-ties, making sure the wires are oriented in the same way.
+Using a bit of masking tape, label the cables. The cable of the servo in the foreground (short part, EB5) should be labeled “R_EB_OUTER”, the one in the background (longest part, EB6) “R_EB_INNER”. Zip-tie the two cables together using 3 zip-ties, making sure the wires are oriented in the same way.
