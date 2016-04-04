@@ -103,7 +103,7 @@ Connect the large servo the the frame using 4 M3x6 cap screws. The servo should 
 Add the servo horns to the small servos. Both should be connected vertically, with the “L_E_VER” servo horn pointing down and the “L_E_HOR” servo horn pointing up. Secure the horns using the remaining screw from the servo bag.
 
 ## Step 3.6
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/3.6.jpg)  
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/3.6.b.jpg)  
 Take 2 M3 nuts and insert them into the 2 eye-frame-spacers. Use a soldering iron, if needed.
 
 ## Step 3.7
