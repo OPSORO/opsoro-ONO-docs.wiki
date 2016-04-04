@@ -11,11 +11,12 @@
 |                | 1x Micro SD card with correct software image |
 
 ## Step 1
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/placeholder.jpg)  
+![](https://raw.githubusercontent.com/OPSORO/opsoro-docs/master/images/ono-electronics/RemoveBackplate.JPG) 
+ 
 Unscrew the 4 screws holding F-5-1 to the frame and remove F-5-1.
 
 ## Step 2
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/placeholder.jpg)  
+![](https://raw.githubusercontent.com/OPSORO/opsoro-docs/master/images/ono-electronics/Backplate.JPG)  
 Insert 4 M2.5x12 screws into F-5-1 from the textured side. Put it down on a table with smooth side facing up and the screws sticking out.
 
 ## Step 3
@@ -23,7 +24,7 @@ Insert 4 M2.5x12 screws into F-5-1 from the textured side. Put it down on a tabl
 Add the 2 laser-cut spacers over the screws.
 
 ## Step 4
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/placeholder.jpg)  
+![](https://raw.githubusercontent.com/OPSORO/opsoro-docs/master/images/ono-electronics/BackplatePie.JPG)  
 Put the Raspberry Pi on top of the plastic spacers. The USB ports of the Pi should be pointing towards the text “F-5-1”. Secure the Raspberry Pi in place by screwing the 4 metal M2.5x10 spacers over the screws.
 
 ## Step 5
