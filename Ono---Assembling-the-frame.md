@@ -23,7 +23,7 @@ Start with F-1-1. Add F-1-9, F-1-10, F-1-11, and F-1-12.
 Add F-1-7 and F-1-8.
 
 ## Step 1.3
-![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-frame/1.3.b.jpg)
+![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-frame/1.3.jpg)
 Add F-1-13 and F-1-16.
 
 ## Step 1.4
