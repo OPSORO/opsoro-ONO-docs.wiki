@@ -48,7 +48,7 @@ Insert an M3 nut into the opening inside the eye shell. Connect a ball joint to 
 
 ## Step 2.3
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/2.3.jpg)  
-Check that the printed pivot-beam has an L engraved on its side. Insert 2 M3 nuts into the hexagonal openings of the pivot-beam. The holes may need to be cleared using a 3 mm drill bit. Use a soldering iron to heat up the nut if it does not fit into the hexagonal opening.
+Check that the printed pivot-beam has an R engraved on its side. Insert 2 M3 nuts into the hexagonal openings of the pivot-beam. The holes may need to be cleared using a 3 mm drill bit. Use a soldering iron to heat up the nut if it does not fit into the hexagonal opening.
 
 ## Step 2.4
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/2.4.jpg)  
@@ -84,11 +84,11 @@ Make sure the 2 opposing holes in the eye-shell are completely free of blobs or 
 
 ## Step 3.1
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/3.1.jpg)  
-Take E2 and the servo motor labeled “L_E_HOR”. Connect the servo on the inside (textured side) of E2 using the screws that came with the servo, with the servo shaft pointing to the rear of the module. The screws should be connected through the tabs on the servo into the textured side of E2. Pay special attention to the position and orientation of the servo!
+Take E2 and the servo motor labeled “R_E_HOR”. Connect the servo on the inside (textured side) of E2 using the screws that came with the servo, with the servo shaft pointing to the rear of the module. The screws should be connected through the tabs on the servo into the textured side of E2. Pay special attention to the position and orientation of the servo!
 
 ## Step 3.2
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/3.2.jpg)  
-Do the same for E1 and the servo motor labeled “L_E_VER”. Again, pay special attention to the position and orientation of the servo!
+Do the same for E1 and the servo motor labeled “R_E_VER”. Again, pay special attention to the position and orientation of the servo!
 
 ## Step 3.3
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/3.3.jpg)  
