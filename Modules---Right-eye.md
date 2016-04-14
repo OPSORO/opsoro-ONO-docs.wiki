@@ -40,7 +40,7 @@ Using an M3 tap, cut threads into the holes you just drilled. This will allow yo
 
 ## Step 2.1
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/2.1.jpg)  
-Check that the printed eye-shell has an L engraved on the inside. Insert the iris into the opening in the eye-shell. No glue should be required.
+Check that the printed eye-shell has an R engraved on the inside. Insert the iris into the opening in the eye-shell. No glue should be required.
 
 ## Step 2.2
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/2.2.jpg)  
