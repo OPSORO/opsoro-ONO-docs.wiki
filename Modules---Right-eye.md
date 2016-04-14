@@ -14,7 +14,7 @@ Zero the servos using a servo tester. Note the polarity of the servo connector: 
 
 ## Step 1.2
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/1.2.jpg)  
-Using a bit of masking tape, label the cables. The two small servos should be labeled “L_E_HOR” and “L_E_VER”, the large servo should be labeled “L_E_LID”.
+Using a bit of masking tape, label the cables. The two small servos should be labeled “R_E_HOR” and “R_E_VER”, the large servo should be labeled “R_E_LID”.
 
 ## Step 1.3
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/1.3.jpg)  
