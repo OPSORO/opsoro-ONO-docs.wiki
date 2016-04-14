@@ -150,7 +150,7 @@ Attach the servo cables together using 2 zip-ties.
 
 ## Step 4.1
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-left-eye/4.1.jpg)  
-Check that the eyelid-gear and eyelid-idler have the letter “R” engraved in them. Using a hammer, carefully insert a F623ZZ bearing into each part. The flange should be facing up (the side of the printed part with the letter “R”) when inserted into the part.
+Check that the eyelid-gear and eyelid-idler have the letter “L” engraved in them. Using a hammer, carefully insert a F623ZZ bearing into each part. The flange should be facing up (the side of the printed part with the letter “L”) when inserted into the part.
 
 ## Step 4.2
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-left-eye/4.2.jpg)  
