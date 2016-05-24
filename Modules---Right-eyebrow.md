@@ -26,7 +26,7 @@ Zero the servos using a servo tester. Note the polarity of the servo connector: 
 
 ## Step 5
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eyebrow/5.jpg)  
-Attach the servo horns to the levers using 2 M3x6 screws per lever. Depending on the brand of the servos, the hole-centers might be misaligned, then adjust with the drill. The horn should be on top of the lever, with the text pointing out. The splined hole of the servo horn should be facing down, the smooth side should be facing up.
+Attach the servo horns to the levers using 2 M3x6 screws per lever. Depending on the brand of the servos, the hole-centers might be misaligned, then adjust with the drill the hole on the laser-cutted plate. The horn should be on top of the lever, with the text pointing out. The splined hole of the servo horn should be facing down, the smooth side should be facing up.
 
 ## Step 6
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eyebrow/6.jpg)  
