@@ -45,6 +45,7 @@ Check that the printed eye-shell has an R engraved on the inside. Insert the iri
 ## Step 2.2
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/2.2.jpg)  
 Insert an M3 nut into the opening inside the eye shell. Connect a ball joint to the protrusion using an M3x16 cap screw.
+The ball joint can be assembled by a short and careful hit by a hammer(gummy hammer preferred).
 
 ## Step 2.3
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/2.3.jpg)  
