@@ -186,7 +186,7 @@ Attach F-1-16 to the frame using the snap connector and using 2 M3x30 cap screws
 
 ## Step 4.10
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-wiring/4.10.jpg)  
-Insert the speaker cable through the hole in F-1-13. Insert 4 nuts into the nut traps in F-1-7 and F-1-8. Attach the speaker to the frame using 4 M3x6 cap screws. Make sure the cable of the speaker is pointed up. Be careful, the speaker is magnetic and will attract nuts and bolts, so try to keep it away from the 4 nuts when you insert it into the frame.
+Insert the speaker cable through the hole in F-1-13. Insert 4 nuts into the nut traps in F-1-7 and F-1-8. Attach the speaker to the frame using 4 M3x10 cap screws. Make sure the cable of the speaker is pointed up. Be careful, the speaker is magnetic and will attract nuts and bolts, so try to keep it away from the 4 nuts when you insert it into the frame.
 
 ## Step 4.11
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/ono-wiring/4.11.jpg)  
