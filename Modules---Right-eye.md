@@ -23,6 +23,7 @@ Take the 1-arm servo horns of the 2 small servos. Drill out the third hole (coun
 ## Step 1.4
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-right-eye/1.4.jpg)  
 Using an M3 tap, cut threads into the holes you just drilled. This will allow you to screw M3 screws into that hole.
+If you do not have this tool, do not worry, with a bit of patience and force you can screw the M3 without tapping it first.
 
 # 2. Eyeball
 | Tools                     | Components         |
