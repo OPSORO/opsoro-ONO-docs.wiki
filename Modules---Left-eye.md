@@ -51,7 +51,7 @@ The ball joint can be assembled by a short and careful hit by a hammer (gummy ha
 
 ## Step 2.3
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-left-eye/2.3.jpg)  
-Check that the printed pivot-beam has an L engraved on its side. Insert 2 M3 nuts into the hexagonal openings of the pivot-beam. The holes may need to be cleared using a 3 mm drill bit. Use a soldering iron to heat up the nut if it does not fit into the hexagonal opening.
+Check that the printed pivot-beam is the same as in the picture. Insert 2 M3 nuts into the hexagonal openings of the pivot-beam. The holes may need to be cleared using a 3 mm drill bit. Use a soldering iron to heat up the nut if it does not fit into the hexagonal opening.
 
 ## Step 2.4
 ![](https://raw.githubusercontent.com/cesarvandevelde/opsoro-docs/master/images/module-left-eye/2.4.jpg)  
